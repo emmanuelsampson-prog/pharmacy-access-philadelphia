@@ -19,10 +19,6 @@ keywords:
   - network accessibility
   - spatial difference in differences
   - Philadelphia
-citation:
-  type: report
-  publisher: University of Pennsylvania
-  url: https://emmanuelsampson-prog.github.io/pharmacy-access-philadelphia/
 google-scholar: true
 ---
 

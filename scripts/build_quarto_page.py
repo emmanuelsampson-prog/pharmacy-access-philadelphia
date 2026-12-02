@@ -158,10 +158,6 @@ keywords:
   - network accessibility
   - spatial difference in differences
   - Philadelphia
-citation:
-  type: report
-  publisher: University of Pennsylvania
-  url: {SITE}
 google-scholar: true
 ---
 '''
