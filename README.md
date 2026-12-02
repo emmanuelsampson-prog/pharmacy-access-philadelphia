@@ -93,8 +93,10 @@ python scripts/create_transfer_notebook.py
 python scripts/execute_notebooks.py
 python scripts/report_content.py
 python scripts/build_figure_fonts.py
-python scripts/build_website.py
+python scripts/publish_site.py
 ```
+
+The public website is a Quarto page generated from the same narrative as the reports. Install [Quarto](https://quarto.org/docs/get-started/), then run `python scripts/publish_site.py` to rebuild `index.qmd`, render it and place the finished page at the repository root, which GitHub Pages serves. Use `quarto preview` to check it locally.
 
 The supplied notebooks capture real ordered execution through IPython's in-process shell because hosted kernel sockets are unavailable. `python scripts/execute_notebooks.py --inprocess` reproduces that route. They remain standard Jupyter notebooks. The full notebook run can take several minutes and requires adequate memory for the network graphs.
 

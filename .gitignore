@@ -13,3 +13,7 @@ data/raw/**
 outputs/private/**
 *.log
 .DS_Store
+
+/.quarto/
+**/*.quarto_ipynb
+/_site/

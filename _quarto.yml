@@ -1,0 +1,61 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+  resources:
+    - outputs/public/*.docx
+    - outputs/public/*.pdf
+    - outputs/public/*.png
+    - outputs/public/*.svg
+    - outputs/public/*.csv
+    - outputs/public/*.json
+    - data/processed/philadelphia_transfer_pairs_2025.csv
+    - .nojekyll
+
+website:
+  title: "Emmanuel Amissah Sampson"
+  site-url: "https://emmanuelsampson-prog.github.io/pharmacy-access-philadelphia/"
+  description: "Pharmacy closures and access in Philadelphia, 2023–2025."
+  page-navigation: false
+  navbar:
+    background: light
+    left:
+      - text: "Research"
+        href: https://emmanuelsampson-prog.github.io/
+      - text: "Report"
+        href: index.qmd
+      - text: "Findings"
+        href: "index.qmd#results"
+      - text: "Downloads"
+        href: "index.qmd#records"
+    right:
+      - icon: github
+        href: https://github.com/emmanuelsampson-prog/pharmacy-access-philadelphia
+        aria-label: GitHub repository
+  page-footer:
+    left: "Emmanuel Amissah Sampson · University of Pennsylvania"
+    right: "Routes use © OpenStreetMap contributors (ODbL 1.0)."
+
+format:
+  html:
+    theme: [default, styles/academic.scss]
+    toc: true
+    toc-location: right
+    toc-title: "Contents"
+    toc-depth: 2
+    number-sections: true
+    number-depth: 2
+    fig-cap-location: bottom
+    tbl-cap-location: top
+    lightbox: true
+    smooth-scroll: true
+    anchor-sections: true
+    citations-hover: false
+    footnotes-hover: true
+    link-external-newwindow: true
+    title-block-style: default
+    crossref:
+      fig-title: "Figure"
+      tbl-title: "Table"
+      title-delim: "."

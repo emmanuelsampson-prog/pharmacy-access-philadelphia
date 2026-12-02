@@ -1,0 +1,159 @@
+/*-- scss:defaults --*/
+// Monochrome academic theme: black, white and greys only.
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Lato:ital,wght@0,400;0,700;1,400&display=swap');
+
+$white: #ffffff;
+$black: #000000;
+$gray-100: #f6f6f6;
+$gray-200: #ececec;
+$gray-300: #d9d9d9;
+$gray-400: #bdbdbd;
+$gray-500: #8c8c8c;
+$gray-600: #666666;
+$gray-700: #444444;
+$gray-800: #2b2b2b;
+$gray-900: #111111;
+
+$body-bg: $white;
+$body-color: $gray-900;
+$body-secondary: $gray-600;
+$primary: $black;
+$secondary: $gray-600;
+$info: $gray-700;
+$success: $gray-700;
+$warning: $gray-700;
+$danger: $black;
+$light: $gray-100;
+$dark: $gray-900;
+
+$link-color: $black;
+$link-hover-color: $gray-600;
+$link-decoration: underline;
+
+$font-family-sans-serif: "Lato", "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+$headings-font-weight: 500;
+$headings-color: $black;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+
+$navbar-bg: $white;
+$navbar-fg: $gray-900;
+$navbar-hl: $black;
+$footer-bg: $white;
+$footer-fg: $gray-600;
+$border-color: $gray-300;
+$table-border-color: $gray-300;
+
+$code-color: $gray-900;
+$code-bg: $gray-100;
+
+$callout-color-note: $gray-700;
+$callout-color-tip: $gray-700;
+$callout-color-important: $black;
+$callout-color-caution: $gray-700;
+$callout-color-warning: $gray-700;
+
+$toc-color: $gray-600;
+$toc-font-size: 0.82rem;
+
+/*-- scss:rules --*/
+body { text-rendering: optimizeLegibility; }
+
+// Justified academic prose
+main p, main li, .abstract p { text-align: justify; hyphens: auto; }
+
+h1, h2, h3, h4, .title, .subtitle { font-family: $headings-font-family; letter-spacing: 0; }
+h1.title { font-size: 2.45rem; line-height: 1.15; font-weight: 500; }
+.subtitle.lead { font-family: $headings-font-family; font-style: italic; font-size: 1.35rem; color: $gray-700; }
+h2 { font-size: 1.75rem; margin-top: 2.6rem; padding-bottom: .3rem; border-bottom: 1px solid $gray-300; }
+h3 { font-size: 1.3rem; margin-top: 1.8rem; }
+.header-section-number { color: $gray-600; margin-right: .35em; }
+
+// Title block
+#title-block-header { border-bottom: 1px solid $black; padding-bottom: 1.4rem; margin-bottom: 1.6rem; }
+.quarto-title-meta-heading { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: $gray-600; }
+.quarto-title-meta-contents, .quarto-title-affiliation { color: $gray-900; }
+.quarto-title-meta-contents p, .quarto-title-affiliation, #title-block-header p { text-align: left; hyphens: manual; }
+.abstract { border-left: 3px solid $black; padding: .2rem 0 .2rem 1.1rem; margin-top: 1.4rem; }
+.abstract .block-title { font-family: $headings-font-family; font-size: 1.2rem; font-weight: 500; text-transform: none; letter-spacing: 0; color: $black; }
+.keywords { font-size: .9rem; color: $gray-700; }
+
+// Navigation
+.navbar { border-bottom: 1px solid $gray-300; box-shadow: none; }
+.navbar-brand .navbar-title, .navbar-title { font-family: $headings-font-family; font-size: 1.25rem; letter-spacing: .01em; color: $black; }
+.navbar .nav-link { color: $gray-800 !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: $black !important; text-decoration: underline; }
+#TOC .nav-link.active, .sidebar nav[role=doc-toc] ul > li > a.active { color: $black; border-left-color: $black; font-weight: 700; }
+
+// Key findings
+.highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid $black; border-bottom: 1px solid $black; margin: 1.6rem 0 2rem; }
+.highlights > div { padding: 1rem 1rem 1rem 0; }
+.highlights > div + div { border-left: 1px solid $gray-300; padding-left: 1rem; }
+.highlights .stat { display: block; font-family: $headings-font-family; font-size: 1.9rem; line-height: 1.1; color: $black; }
+.highlights .label { display: block; font-size: .86rem; color: $gray-700; margin-top: .35rem; text-align: left; }
+@media (max-width: 767px) {
+  .highlights { grid-template-columns: 1fr; }
+  .highlights > div + div { border-left: 0; border-top: 1px solid $gray-300; padding-left: 0; }
+}
+
+// Figures and tables
+.quarto-figure img, figure img { border: 1px solid $gray-200; background: $white; }
+figcaption, .figure-caption, .quarto-float-caption, caption { color: $gray-700; font-size: .88rem; text-align: left; line-height: 1.5; }
+.quarto-float-caption-top, caption { font-weight: 400; }
+table { font-size: .9rem; font-variant-numeric: tabular-nums; }
+table thead th { border-bottom: 1.5px solid $black !important; font-weight: 700; }
+table > :not(caption) > * > * { border-color: $gray-300; }
+.table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-accent-bg: #f6f6f6; }
+
+// Reference list
+ol.reference-list { padding-left: 2.2rem; font-size: .9rem; }
+ol.reference-list li { margin-bottom: .55rem; text-align: left; }
+ol.reference-list li:target { background: $gray-200; }
+a.cite { text-decoration: none; border-bottom: 1px dotted $gray-600; }
+
+// Downloads
+.downloads { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .8rem; margin: 1rem 0 1.4rem; }
+.downloads a { display: block; border: 1px solid $black; padding: .75rem .9rem; text-decoration: none; text-align: left; }
+.downloads a:hover { background: $black; color: $white; }
+.downloads a strong { display: block; font-family: $headings-font-family; font-size: 1.1rem; font-weight: 500; }
+.downloads a span { font-size: .82rem; color: inherit; opacity: .8; }
+
+// Interactive panels (transfer explorer, record selector, calculators)
+.explorer, .calc, .timeline-record-view, .event-explorer {
+  border: 1px solid $gray-400; padding: 1.1rem 1.2rem; margin: 1.6rem 0; background: $white;
+  h3 { margin-top: 0; font-size: 1.25rem; border: 0; }
+  label { display: block; font-size: .82rem; font-weight: 700; margin: .7rem 0 .25rem; color: $gray-800; }
+  select, input { width: 100%; max-width: 30rem; padding: .45rem .55rem; border: 1px solid $gray-700; border-radius: 0; background: $white; color: $black; font: inherit; accent-color: $black; }
+  p { text-align: left; }
+}
+.explorer-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.2rem; align-items: start; margin-top: 1rem; }
+.explorer-grid svg { width: 100%; height: auto; border: 1px solid $gray-200; }
+#transfer-detail h4 { font-family: $headings-font-family; font-size: 1.2rem; margin-top: 0; }
+#transfer-detail .route-number { font-family: $headings-font-family; font-size: 2rem; margin: .4rem 0; }
+#transfer-detail .notice { border-left: 3px solid $black; padding-left: .7rem; }
+@media (max-width: 767px) { .explorer-grid { grid-template-columns: 1fr; } }
+.mini { font-size: .82rem; color: $gray-700; }
+.timeline-record-view summary { cursor: pointer; font-weight: 700; }
+.timeline-records { list-style: none; padding: 0; margin: .8rem 0; }
+.timeline-records li { border-top: 1px solid $gray-300; padding: .6rem 0; display: grid; gap: .15rem; }
+.timeline-records time { font-size: .82rem; color: $gray-600; }
+.timeline-flag { font-size: .75rem; border: 1px solid $black; padding: 0 .35rem; justify-self: start; }
+.timeline-downloads { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .85rem; }
+.calc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 1rem; }
+@media (max-width: 767px) { .calc-grid { grid-template-columns: 1fr; } }
+.calc output { display: block; font-family: $headings-font-family; font-size: 2rem; margin: 1rem 0 .2rem; color: $black; }
+.event-stats { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid $black; border-bottom: 1px solid $black; margin: 1rem 0; }
+.event-stats div { padding: .6rem .8rem .6rem 0; }
+.event-stats div + div { border-left: 1px solid $gray-300; padding-left: .8rem; }
+.event-stats span { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; color: $gray-600; }
+.event-stats strong { font-family: $headings-font-family; font-size: 1.6rem; font-weight: 500; }
+.event-explorer img { width: 100%; height: auto; border: 1px solid $gray-200; }
+.event-explorer details { margin-top: .8rem; }
+.event-explorer table { width: 100%; }
+
+// Notices and footer
+.notice-box { border: 1px solid $gray-400; padding: .9rem 1.1rem; font-size: .85rem; color: $gray-700; margin: 1.4rem 0; }
+.notice-box p { text-align: left; }
+.nav-footer { border-top: 1px solid $gray-300; font-size: .85rem; }
+.nav-footer a { color: $gray-700; }
