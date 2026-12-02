@@ -2,7 +2,9 @@
 title: "Pharmacy Closures and Access in Philadelphia 2023–2025"
 subtitle: "Historical evidence and before and after access with a research design for travel and emissions"
 author:
-  - name: "Emmanuel Amissah Sampson"
+  - name:
+      given: "Emmanuel Amissah"
+      family: "Sampson"
     affiliations:
       - name: "Stuart Weitzman School of Design, University of Pennsylvania"
         city: Philadelphia

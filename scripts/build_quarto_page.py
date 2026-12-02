@@ -141,7 +141,9 @@ def main():
 title: "{TITLE}"
 subtitle: "{SUBTITLE}"
 author:
-  - name: "{AUTHOR}"
+  - name:
+      given: "Emmanuel Amissah"
+      family: "Sampson"
     affiliations:
       - name: "Stuart Weitzman School of Design, University of Pennsylvania"
         city: Philadelphia
